@@ -12,6 +12,8 @@ Refresh the public README for the hackathon project and improve the descriptions
 - Maintain one repository-root worklog and add no code comments.
 - Follow the confirmed order with the demo GIFs before Why imitation learning and Method before Results.
 
+- Match the centered AI-Bio-Hackathon README opening while keeping the main content left-aligned.
+
 ## Owners
 
 - Codex owns documentation edits, GitHub commits, and verification.
@@ -23,11 +25,15 @@ Refresh the public README for the hackathon project and improve the descriptions
 - [x] Verify the published changes on the default branch.
 - [x] Publish and verify the confirmed section order.
 
+- [ ] Publish and verify the centered README opening.
+
 ## Decisions
 
 - GitHub displays the last commit that touched each folder. Use a focused documentation commit per folder to update those messages while preserving shared history.
 - The first layout featured Fig. 4 after At a glance, kept Figs. 1–3 and 5–6 with the replay table, and placed the footage after Results.
 - The user approved moving the footage before the imitation-learning rationale and restoring Method above Results. Fig. 4 and the supporting plots retain their placements relative to At a glance and Results.
+
+- Center the title, event details, and badges using the same GitHub Markdown alignment as AI-Bio-Hackathon.
 
 ## State
 
