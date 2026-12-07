@@ -25,7 +25,7 @@ Refresh the public README for the hackathon project and improve the descriptions
 - [x] Verify the published changes on the default branch.
 - [x] Publish and verify the confirmed section order.
 
-- [ ] Publish and verify the centered README opening.
+- [x] Publish and verify the centered README opening.
 
 ## Decisions
 
@@ -38,3 +38,5 @@ Refresh the public README for the hackathon project and improve the descriptions
 ## State
 
 The revised README and five folder guides are published on main. Verified the figure order, the single trophy, 32 relative references, and the latest commit message for each top-level folder. The confirmed order is published and verified on main. The three GIFs precede Why imitation learning, Fig. 4 follows At a glance, and Method precedes Results.
+
+Published and verified the centered README opening on `main`. The existing copy and all main content were preserved.
