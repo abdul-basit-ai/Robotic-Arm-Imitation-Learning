@@ -1,3 +1,5 @@
+<div align="center">
+
 # Learning to pick apples from human demonstrations
 
 **Apple Picking · Challenge 2, Benelux Robotics Hackathon 2026**  
@@ -6,6 +8,8 @@
 ![LeRobot 0.6.0](https://img.shields.io/badge/LeRobot-0.6.0-ffcc4d)
 ![Robot: MechArm 270 M5](https://img.shields.io/badge/robot-MechArm%20270%20M5-555555)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776ab)
+
+</div>
 
 **The challenge.** Pick apples from an artificial tree with a vacuum gripper, place them in a box, and leave the pears and oranges in place. The arm needs to line up the suction cup, make a seal, and detach the apple without disturbing nearby fruit. [Hackathon brief](https://luma.com/hdg4ktrb)
 
